@@ -1,4 +1,4 @@
-![](https://github.com/Gerzon-MISO/documentacion/issues/1#issue-802605548)
+![imagen](https://user-images.githubusercontent.com/78182554/107108806-ce979600-6808-11eb-8df7-2e1f4be7bc64.png)
 
 | Concepto  | Descripción  | Observaciones |
 | :---------------: | :---------------: | :---------------: |
