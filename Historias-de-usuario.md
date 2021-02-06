@@ -20,5 +20,5 @@
 | HU018 | Listar Gastos | Como usuario de la aplicación quiero listar todas los gasto creados para ser mostradas en la página principal de la aplicación. | Analista de Negocio | 
 | HU019 | Ver información del gasto | Como usuario de la aplicación quiero ver la información de un gasto para conocer el concepto, valor  y viajero a quien corresponde. | Analista de Negocio |
 | HU020 | Ver información del gasto | Como usuario de la aplicación quiero ver la información de un gasto para conocer el concepto, valor  y viajero a quien corresponde. | Analista de Negocio | 
-| HU021 | Reporte de gastos | Como usuario de la aplicación quiero generar un reporte de gastos para conocer cuanto ha gastado cada viajero en la actividad. | Analista de Negocio |
-| HU022 | Reporte de compensación | Como usuario de la aplicación quiero generar un reporte de compensación para dividir equitativamente ls gastos entre los viajeros. | Analista de Negocio |
+| HU021 | Reporte de gastos | Como usuario de la aplicación quiero generar un reporte de gastos para conocer cuánto ha gastado cada viajero en la actividad. | Analista de Negocio |
+| HU022 | Reporte de compensación | Como usuario de la aplicación quiero generar un reporte de compensación para dividir equitativamente los gastos entre los viajeros que pariciparon de una actividad. | Analista de Negocio |
