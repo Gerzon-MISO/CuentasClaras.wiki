@@ -1,6 +1,6 @@
 | Código | Nombre | Descripción | Responsable | 
 |--------|--------|-------------|-------------| 
-| HU001 | Pantalla principal | Como usuario de la aplicación quiero disponer de una pantalla principal al iniciar la aplicación para posteriormente visualizar las actividades y viajeros registrados en la aplicación. | Analista de Negocio | 
+| HU001 | Pantalla principal | Como usuario de la aplicación quiero disponer de una pantalla principal al iniciar la aplicación para posteriormente visualizar las actividades y viajeros registrados en la misma. | Analista de Negocio | 
 | HU002 | Pantalla Viajero | Como usuario de la aplicación quiero disponer de una pantalla para la gestión de los viajeros . | Analista de Negocio | 
 | HU003 | Crear Viajero | Como usuario de la aplicación quiero crear una nuevo viajero para ser relacionado a las actividades y visualizarlo en la página principal de la aplicación. | Analista de Negocio | 
 | HU004 | Editar Viajero | Como Usuario de la aplicación quiero editar un viajero para actualizar o corregir la información. | Analista de Negocio | 
