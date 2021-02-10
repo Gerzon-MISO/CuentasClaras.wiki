@@ -15,6 +15,5 @@
 | HU013 | Borrar Gasto | Como Usuario de la aplicación quiero eliminar un gasto para en caso de no ser requerida o necesario por la aplicación. |  | 
 | HU014 | Listar Gastos | Como usuario de la aplicación quiero listar todas los gasto creados para ser mostradas en la página principal de la aplicación. |  | 
 | HU015 | Ver información del gasto | Como usuario de la aplicación quiero ver la información de un gasto para conocer el concepto, valor  y viajero a quien corresponde. |  |
-| HU016 | Ver información del gasto | Como usuario de la aplicación quiero ver la información de un gasto para conocer el concepto, valor  y viajero a quien corresponde. |  | 
-| HU017 | Reporte de gastos | Como usuario de la aplicación quiero generar un reporte de gastos para conocer cuánto ha gastado cada viajero en la actividad. |  |
-| HU018 | Reporte de compensación | Como usuario de la aplicación quiero generar un reporte de compensación para dividir equitativamente los gastos entre los viajeros que participaron de una actividad. |  |
+| HU016 | Reporte de gastos | Como usuario de la aplicación quiero generar un reporte de gastos para conocer cuánto ha gastado cada viajero en la actividad. |  |
+| HU017 | Reporte de compensación | Como usuario de la aplicación quiero generar un reporte de compensación para dividir equitativamente los gastos entre los viajeros que participaron de una actividad. |  |
